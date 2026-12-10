@@ -37,31 +37,11 @@ If you're working on something and could use a frontend dev, [email me](mailto:i
 
 <br>
 
-## 🚀 Featured project
-
-<table>
-<tr>
-<td>
-
-### almost · *almost yours*
-
-An intentional wishlist manager with a quiet luxury feel. Tag wishes as Need, Want or Luxury, see the live gap between your savings and your targets, and pool funds with friends using invite codes.
-
-**Next.js 16** · **TypeScript** · **Tailwind CSS v4** · **Firebase** · **Vercel Blob**
-
-[**View live →**](https://almost.vinodjangid.site)
-
-</td>
-</tr>
-</table>
-
-<br>
-
 ## 🛠 Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,nodejs,firebase&perline=10" alt="Languages and frameworks" />
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,nodejs,firebase,supabase,mongodb&perline=12" alt="Languages, frameworks and databases" />
 <br><br>
 <img src="https://skillicons.dev/icons?i=figma,git,github,netlify,vercel&perline=10" alt="Tools" />
 
@@ -78,14 +58,14 @@ An intentional wishlist manager with a quiet luxury feel. Tag wishes as Need, Wa
 
 <br><br>
 
-<img src="https://github-readme-stats.vercel.app/api?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
+<img src="https://github-stats-extended.vercel.app/api?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub stats" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
 
 <br><br>
 
 ### 🔝 Top Contributed Repo
 
-<img src="https://github-readme-stats.vercel.app/api?username=vinodjangid07&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repo" />
+<img src="https://github-contributor-stats.vercel.app/api?username=vinodjangid07&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repo" />
 
 </div>
 
