@@ -1,0 +1,26 @@
+<svg width="850" height="160" viewBox="0 0 850 160" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vinod Jangid, frontend developer based in Jaipur, India">
+  <rect width="850" height="160" fill="#0D1117"/>
+
+  <!-- Simple bold name, flat color, no sheen/gradient -->
+  <text x="0" y="82" fill="#F0F2F5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-1.6">Vinod Jangid</text>
+
+  <!-- Quiet rotating plain-text subtitle -->
+    <g opacity="1">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.283;0.333;0.97;1" values="1;1;0;0;1"/>
+      <text x="0" y="122" fill="#B1BAC4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">Frontend developer based in Jaipur, India. <tspan fill="#9B72FF" font-weight="600">|</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.333;0.363;0.617;0.667;1" values="0;0;1;1;0;0"/>
+      <text x="0" y="122" fill="#B1BAC4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">Building web apps with Next.js, Astro and Supabase. <tspan fill="#9B72FF" font-weight="600">|</tspan></text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0;0.667;0.697;0.950;1.000;1" values="0;0;1;1;0;0"/>
+      <text x="0" y="122" fill="#B1BAC4" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="16">Making small UI experiments for Uiverse and CodePen. <tspan fill="#9B72FF" font-weight="600">|</tspan></text>
+    </g>
+
+  <!-- Clean solid baseline rule with calm single-color slide -->
+  <line x1="0" y1="152" x2="850" y2="152" stroke="#2A2F3A" stroke-width="1"/>
+  <rect x="0" y="151" width="96" height="2" fill="#9B72FF">
+    <animate attributeName="x" values="0;754;0" dur="14s" repeatCount="indefinite"/>
+  </rect>
+</svg>

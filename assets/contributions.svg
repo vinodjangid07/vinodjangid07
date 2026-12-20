@@ -1,0 +1,56 @@
+<svg width="850" height="244" viewBox="0 0 850 244" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub contributions from Dec 2025 to Dec 2026: 477 total contributions, 132 active days, peak month November 2026 with 97">
+  <rect width="850" height="244" rx="10" fill="#11141A" stroke="#2A2F3A" stroke-width="1"/>
+
+  <!-- Plain normal-case header -->
+  <text x="28" y="34" fill="#F0F2F5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="15.5" font-weight="600">Contributions (Dec 2025 to Dec 2026)</text>
+  <text x="822" y="34" text-anchor="end" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5">477 total · 132 active days</text>
+  <line x1="28" y1="50" x2="822" y2="50" stroke="#1E232D" stroke-width="1"/>
+
+  <!-- Axes & grid -->
+  <line x1="56" y1="198.0" x2="808" y2="198.0" stroke="#2A2F3A" stroke-width="1"/>
+  <text x="44" y="202.0" text-anchor="end" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">0</text>
+  <line x1="56" y1="147.1" x2="808" y2="147.1" stroke="#1E232D" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="44" y="151.1" text-anchor="end" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">50</text>
+  <line x1="56" y1="96.2" x2="808" y2="96.2" stroke="#1E232D" stroke-width="1" stroke-dasharray="3 4"/>
+  <text x="44" y="100.2" text-anchor="end" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5">100</text>
+
+  <!-- Solid single-color fill & crisp stroke (no rainbow gradient) -->
+  <path d="M56.0 181.7 C87.3 181.7, 87.3 176.6, 118.7 176.6 C150.0 176.6, 150.0 196.0, 181.3 196.0 C212.7 196.0, 212.7 198.0, 244.0 198.0 C275.3 198.0, 275.3 115.5, 306.7 115.5 C338.0 115.5, 338.0 119.6, 369.3 119.6 C400.7 119.6, 400.7 166.4, 432.0 166.4 C463.3 166.4, 463.3 184.8, 494.7 184.8 C526.0 184.8, 526.0 164.4, 557.3 164.4 C588.7 164.4, 588.7 167.5, 620.0 167.5 C651.3 167.5, 651.3 157.3, 682.7 157.3 C714.0 157.3, 714.0 99.2, 745.3 99.2 C776.7 99.2, 776.7 166.4, 808.0 166.4 L808.0 198.0 L56.0 198.0 Z" fill="#9B72FF" fill-opacity="0.14"/>
+  <path d="M56.0 181.7 C87.3 181.7, 87.3 176.6, 118.7 176.6 C150.0 176.6, 150.0 196.0, 181.3 196.0 C212.7 196.0, 212.7 198.0, 244.0 198.0 C275.3 198.0, 275.3 115.5, 306.7 115.5 C338.0 115.5, 338.0 119.6, 369.3 119.6 C400.7 119.6, 400.7 166.4, 432.0 166.4 C463.3 166.4, 463.3 184.8, 494.7 184.8 C526.0 184.8, 526.0 164.4, 557.3 164.4 C588.7 164.4, 588.7 167.5, 620.0 167.5 C651.3 167.5, 651.3 157.3, 682.7 157.3 C714.0 157.3, 714.0 99.2, 745.3 99.2 C776.7 99.2, 776.7 166.4, 808.0 166.4" fill="none" stroke="#9B72FF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Calm traveling point along the real data curve -->
+  <circle r="4.5" fill="#F0F2F5" stroke="#9B72FF" stroke-width="2">
+    <animateMotion dur="9s" repeatCount="indefinite" path="M56.0 181.7 C87.3 181.7, 87.3 176.6, 118.7 176.6 C150.0 176.6, 150.0 196.0, 181.3 196.0 C212.7 196.0, 212.7 198.0, 244.0 198.0 C275.3 198.0, 275.3 115.5, 306.7 115.5 C338.0 115.5, 338.0 119.6, 369.3 119.6 C400.7 119.6, 400.7 166.4, 432.0 166.4 C463.3 166.4, 463.3 184.8, 494.7 184.8 C526.0 184.8, 526.0 164.4, 557.3 164.4 C588.7 164.4, 588.7 167.5, 620.0 167.5 C651.3 167.5, 651.3 157.3, 682.7 157.3 C714.0 157.3, 714.0 99.2, 745.3 99.2 C776.7 99.2, 776.7 166.4, 808.0 166.4"/>
+  </circle>
+
+  <!-- Labels and data points -->
+  <text x="56.0" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Dec</text>
+  <text x="118.7" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Jan</text>
+  <text x="181.3" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Feb</text>
+  <text x="244.0" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Mar</text>
+  <text x="306.7" y="222.0" text-anchor="middle" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Apr</text>
+  <text x="369.3" y="222.0" text-anchor="middle" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">May</text>
+  <text x="432.0" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Jun</text>
+  <text x="494.7" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Jul</text>
+  <text x="557.3" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Aug</text>
+  <text x="620.0" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Sep</text>
+  <text x="682.7" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Oct</text>
+  <text x="745.3" y="222.0" text-anchor="middle" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="600">Nov</text>
+  <text x="808.0" y="222.0" text-anchor="middle" fill="#8B949E" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="11.5" font-weight="400">Dec*</text>
+  <circle cx="56.0" cy="181.7" r="2.2" fill="#9B72FF"/>
+  <circle cx="118.7" cy="176.6" r="2.2" fill="#9B72FF"/>
+  <circle cx="181.3" cy="196.0" r="2.2" fill="#9B72FF"/>
+  <circle cx="244.0" cy="198.0" r="2.2" fill="#9B72FF"/>
+  <circle cx="306.7" cy="115.5" r="3" fill="#9B72FF" stroke="#11141A" stroke-width="1.5"/>
+  <text x="306.7" y="103.5" text-anchor="middle" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">81</text>
+  <circle cx="369.3" cy="119.6" r="3" fill="#9B72FF" stroke="#11141A" stroke-width="1.5"/>
+  <text x="369.3" y="107.6" text-anchor="middle" fill="#B1BAC4" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">77</text>
+  <circle cx="432.0" cy="166.4" r="2.2" fill="#9B72FF"/>
+  <circle cx="494.7" cy="184.8" r="2.2" fill="#9B72FF"/>
+  <circle cx="557.3" cy="164.4" r="2.2" fill="#9B72FF"/>
+  <circle cx="620.0" cy="167.5" r="2.2" fill="#9B72FF"/>
+  <circle cx="682.7" cy="157.3" r="2.2" fill="#9B72FF"/>
+  <circle cx="745.3" cy="99.2" r="4" fill="#9B72FF" stroke="#11141A" stroke-width="1.5"/>
+  <text x="745.3" y="87.2" text-anchor="middle" fill="#F0F2F5" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12" font-weight="600">97</text>
+  <circle cx="808.0" cy="166.4" r="2.2" fill="#9B72FF"/>
+</svg>
