@@ -1,0 +1,17 @@
+<svg width="850" height="20" viewBox="0 0 850 20" fill="none" xmlns="http://www.w3.org/2000/svg" role="presentation">
+  <defs>
+    <linearGradient id="div-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B72FF" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#9B72FF" stop-opacity="0.95"/>
+      <stop offset="70%" stop-color="#C84630" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C84630" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="div-clip"><rect x="0" y="0" width="850" height="20"/></clipPath>
+  </defs>
+  <g clip-path="url(#div-clip)">
+    <line x1="0" y1="10" x2="850" y2="10" stroke="#262633" stroke-width="1"/>
+    <rect x="-180" y="9" width="180" height="2" rx="1" fill="url(#div-beam)">
+      <animate attributeName="x" values="-180;850" dur="4.8s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

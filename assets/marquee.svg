@@ -1,0 +1,51 @@
+<svg width="850" height="48" viewBox="0 0 850 48" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech stack marquee">
+  <defs>
+    <clipPath id="mq-clip">
+      <rect x="0" y="0" width="850" height="48" rx="10"/>
+    </clipPath>
+    <linearGradient id="mq-fade-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C0C0E"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mq-fade-r" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0C0C0E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#0C0C0E"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#mq-clip)">
+    <rect width="850" height="48" fill="#121217"/>
+    <g>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1238.4 0" dur="28s" repeatCount="indefinite"/>
+      <circle cx="6" cy="24" r="2.6" fill="#9B72FF"/><text x="18" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">NEXT.JS</text>
+      <circle cx="101.80000000000001" cy="24" r="2.6" fill="#A6A6B5"/><text x="113.80000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">REACT</text>
+      <circle cx="182.8" cy="24" r="2.6" fill="#EA6F59"/><text x="194.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">ASTRO</text>
+      <circle cx="263.8" cy="24" r="2.6" fill="#9B72FF"/><text x="275.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">TYPESCRIPT</text>
+      <circle cx="381.8" cy="24" r="2.6" fill="#A6A6B5"/><text x="393.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">TAILWIND CSS</text>
+      <circle cx="514.6" cy="24" r="2.6" fill="#34D399"/><text x="526.6" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">NODE.JS</text>
+      <circle cx="610.4000000000001" cy="24" r="2.6" fill="#34D399"/><text x="622.4000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">SUPABASE</text>
+      <circle cx="713.6000000000001" cy="24" r="2.6" fill="#F59E0B"/><text x="725.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">FIREBASE</text>
+      <circle cx="816.8000000000002" cy="24" r="2.6" fill="#34D399"/><text x="828.8000000000002" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">MONGODB</text>
+      <circle cx="912.6000000000001" cy="24" r="2.6" fill="#C4ADFF"/><text x="924.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">FIGMA</text>
+      <circle cx="993.6000000000001" cy="24" r="2.6" fill="#EA6F59"/><text x="1005.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">UI/UX CRAFT</text>
+      <circle cx="1119.0000000000002" cy="24" r="2.6" fill="#A6A6B5"/><text x="1131.0000000000002" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">OPEN SOURCE</text>
+      <g transform="translate(1238.4, 0)">
+      <circle cx="6" cy="24" r="2.6" fill="#9B72FF"/><text x="18" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">NEXT.JS</text>
+      <circle cx="101.80000000000001" cy="24" r="2.6" fill="#A6A6B5"/><text x="113.80000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">REACT</text>
+      <circle cx="182.8" cy="24" r="2.6" fill="#EA6F59"/><text x="194.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">ASTRO</text>
+      <circle cx="263.8" cy="24" r="2.6" fill="#9B72FF"/><text x="275.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">TYPESCRIPT</text>
+      <circle cx="381.8" cy="24" r="2.6" fill="#A6A6B5"/><text x="393.8" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">TAILWIND CSS</text>
+      <circle cx="514.6" cy="24" r="2.6" fill="#34D399"/><text x="526.6" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">NODE.JS</text>
+      <circle cx="610.4000000000001" cy="24" r="2.6" fill="#34D399"/><text x="622.4000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">SUPABASE</text>
+      <circle cx="713.6000000000001" cy="24" r="2.6" fill="#F59E0B"/><text x="725.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">FIREBASE</text>
+      <circle cx="816.8000000000002" cy="24" r="2.6" fill="#34D399"/><text x="828.8000000000002" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">MONGODB</text>
+      <circle cx="912.6000000000001" cy="24" r="2.6" fill="#C4ADFF"/><text x="924.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">FIGMA</text>
+      <circle cx="993.6000000000001" cy="24" r="2.6" fill="#EA6F59"/><text x="1005.6000000000001" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">UI/UX CRAFT</text>
+      <circle cx="1119.0000000000002" cy="24" r="2.6" fill="#A6A6B5"/><text x="1131.0000000000002" y="28" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.4">OPEN SOURCE</text>
+      </g>
+    </g>
+    <rect x="0" y="0" width="90" height="48" fill="url(#mq-fade-l)"/>
+    <rect x="760" y="0" width="90" height="48" fill="url(#mq-fade-r)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="47" rx="9.5" fill="none" stroke="#262633" stroke-width="1"/>
+</svg>

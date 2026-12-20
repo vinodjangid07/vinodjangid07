@@ -1,0 +1,221 @@
+<svg width="850" height="276" viewBox="0 0 850 276" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Vinod Jangid — Frontend Engineer &amp; UI Craft">
+  <defs>
+    <clipPath id="hero-clip">
+      <rect x="0" y="0" width="850" height="276" rx="16"/>
+    </clipPath>
+
+    <radialGradient id="orb-violet" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#9B72FF" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#5B3DB8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="orb-vermilion" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#C84630" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#C84630" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="name-sheen" x1="-100%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F7F6F2"/>
+      <stop offset="40%" stop-color="#F7F6F2"/>
+      <stop offset="50%" stop-color="#C4ADFF"/>
+      <stop offset="60%" stop-color="#F7F6F2"/>
+      <stop offset="100%" stop-color="#F7F6F2"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="-0.6 0" to="1.4 0" dur="6.5s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <linearGradient id="seam-beam" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#9B72FF" stop-opacity="0"/>
+      <stop offset="40%" stop-color="#9B72FF" stop-opacity="0.85"/>
+      <stop offset="65%" stop-color="#C84630" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#C84630" stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="card-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C1C26"/>
+      <stop offset="100%" stop-color="#111116"/>
+    </linearGradient>
+
+    <filter id="glow-v" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#hero-clip)">
+    <!-- Canvas -->
+    <rect width="850" height="276" fill="#0C0C0E"/>
+
+    <!-- Drifting ambient aurora orbs -->
+    <circle cx="190" cy="70" r="270" fill="url(#orb-violet)">
+      <animate attributeName="cx" values="170;260;170" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="60;110;60" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="720" cy="210" r="230" fill="url(#orb-vermilion)">
+      <animate attributeName="cx" values="735;660;735" dur="13s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="220;170;220" dur="10s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Subtle blueprint grid -->
+    <line x1="50" y1="52" x2="50" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="100" y1="52" x2="100" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="150" y1="52" x2="150" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="200" y1="52" x2="200" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="250" y1="52" x2="250" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="300" y1="52" x2="300" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="350" y1="52" x2="350" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="400" y1="52" x2="400" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="450" y1="52" x2="450" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="500" y1="52" x2="500" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="550" y1="52" x2="550" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="600" y1="52" x2="600" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="650" y1="52" x2="650" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="700" y1="52" x2="700" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="750" y1="52" x2="750" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="800" y1="52" x2="800" y2="276" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="0" y1="98" x2="850" y2="98" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="0" y1="144" x2="850" y2="144" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="0" y1="190" x2="850" y2="190" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+    <line x1="0" y1="236" x2="850" y2="236" stroke="#FFFFFF" stroke-opacity="0.024" stroke-width="1"/>
+
+    <!-- Top status bar -->
+    <rect x="0" y="0" width="850" height="52" fill="#121217" fill-opacity="0.55"/>
+    <line x1="0" y1="52" x2="850" y2="52" stroke="#1E1E28" stroke-width="1"/>
+
+    <!-- Pulsing status indicator -->
+    <circle cx="30" cy="26" r="7" fill="#34D399" opacity="0.2">
+      <animate attributeName="r" values="4;10;4" dur="2.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0;0.35" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="30" cy="26" r="3.5" fill="#34D399"/>
+    <text x="44" y="30" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1.1">ATOMIC ASHER LLP</text>
+
+    <text x="425" y="30" text-anchor="middle" fill="#6E6E80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="1">JAIPUR, IN  ·  26.91° N  75.79° E</text>
+
+    <text x="820" y="30" text-anchor="end" fill="#6E6E80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="0.9">EST. 2021  ·  <tspan fill="#C4ADFF">v2026.12</tspan></text>
+
+    <!-- Corner registration ticks -->
+    <g stroke="#6E6E80" stroke-opacity="0.45" stroke-width="1">
+      <path d="M14 68 H24 M19 63 V73"/>
+      <path d="M826 68 H836 M831 63 V73"/>
+      <path d="M14 258 H24 M19 253 V263"/>
+      <path d="M826 258 H836 M831 253 V263"/>
+    </g>
+
+    <!-- Left editorial typography -->
+    <rect x="48" y="88" width="22" height="2.5" rx="1.2" fill="#C84630"/>
+    <text x="78" y="93" fill="#C4ADFF" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1.8">FRONTEND ENGINEER &amp; UI CRAFT</text>
+
+    <text x="46" y="160" fill="url(#name-sheen)" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-2.4">Vinod Jangid</text>
+
+    <!-- Rotating role ticker -->
+      <g opacity="1">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.220;0.248;0.975;1" values="1;1;0;0;1"/>
+        <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite" keyTimes="0;0.220;0.248;0.975;1" values="0 0;0 0;0 -4;0 5;0 0"/>
+        <text x="48" y="196" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="-0.1">Building frontend systems that people enjoy using.</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.250;0.275;0.470;0.498;1" values="0;0;1;1;0;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite" keyTimes="0;0.250;0.275;0.470;0.498;1" values="0 6;0 6;0 0;0 0;0 -4;0 6"/>
+        <text x="48" y="196" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="-0.1">Next.js  ·  Astro  ·  TypeScript  ·  Tailwind  ·  Supabase</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.500;0.525;0.720;0.748;1" values="0;0;1;1;0;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite" keyTimes="0;0.500;0.525;0.720;0.748;1" values="0 6;0 6;0 0;0 0;0 -4;0 6"/>
+        <text x="48" y="196" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="-0.1">Tactile UI, dashboards, local-first apps &amp; micro-interactions.</text>
+      </g>
+      <g opacity="0">
+        <animate attributeName="opacity" dur="16s" repeatCount="indefinite" keyTimes="0;0.750;0.775;0.970;0.998;1" values="0;0;1;1;0;0"/>
+        <animateTransform attributeName="transform" type="translate" dur="16s" repeatCount="indefinite" keyTimes="0;0.750;0.775;0.970;0.998;1" values="0 6;0 6;0 0;0 0;0 -4;0 6"/>
+        <text x="48" y="196" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="13.5" letter-spacing="-0.1">Open-source creator on GitHub, Uiverse &amp; CodePen.</text>
+      </g>
+
+    <!-- Quick stat pills -->
+      <rect x="48" y="220" width="108" height="28" rx="14" fill="#17171F" stroke="#262633" stroke-width="1"/>
+      <circle cx="62" cy="234" r="3" fill="#34D399"/>
+      <text x="73" y="238" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.5">57 REPOS</text>
+      <rect x="166" y="220" width="114" height="28" rx="14" fill="#17171F" stroke="#262633" stroke-width="1"/>
+      <circle cx="180" cy="234" r="3" fill="#9B72FF"/>
+      <text x="191" y="238" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.5">492+ STARS</text>
+      <rect x="290" y="220" width="126" height="28" rx="14" fill="#17171F" stroke="#262633" stroke-width="1"/>
+      <circle cx="304" cy="234" r="3" fill="#EA6F59"/>
+      <text x="315" y="238" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.5">1,226+ HRS</text>
+      <rect x="426" y="220" width="126" height="28" rx="14" fill="#17171F" stroke="#262633" stroke-width="1"/>
+      <circle cx="440" cy="234" r="3" fill="#F59E0B"/>
+      <text x="451" y="238" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.5">337 FOLLOWERS</text>
+
+    <!-- Right focal interactive UI artifact (nod to Uiverse & tactile craft) -->
+    <g transform="translate(692, 160)">
+      <!-- Orbital dashed ring -->
+      <circle r="86" fill="none" stroke="#262633" stroke-width="1" stroke-dasharray="4 6">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="36s" repeatCount="indefinite"/>
+      </circle>
+      <!-- Orbiting dots -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/>
+        <circle cx="86" cy="0" r="3.5" fill="#9B72FF" filter="url(#glow-v)"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" from="180" to="-180" dur="22s" repeatCount="indefinite"/>
+        <circle cx="86" cy="0" r="2.8" fill="#C84630"/>
+      </g>
+
+      <!-- Floating tilted back card -->
+      <g opacity="0.55">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="6s" repeatCount="indefinite"/>
+        <rect x="-56" y="-44" width="124" height="84" rx="12" transform="rotate(-7)" fill="#13131A" stroke="#262633" stroke-width="1"/>
+      </g>
+
+      <!-- Floating main interactive UI card -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -5;0 0" dur="4.8s" repeatCount="indefinite"/>
+        <rect x="-66" y="-46" width="132" height="92" rx="14" fill="url(#card-grad)" stroke="#333344" stroke-width="1"/>
+        <!-- Mini header bar inside card -->
+        <rect x="-54" y="-33" width="38" height="5" rx="2.5" fill="#2D2D3D"/>
+        <!-- Animated micro-toggle switch -->
+        <rect x="26" y="-37" width="28" height="14" rx="7" fill="#262634">
+          <animate attributeName="fill" values="#262634;#9B72FF;#9B72FF;#262634" keyTimes="0;0.35;0.75;1" dur="5s" repeatCount="indefinite"/>
+        </rect>
+        <circle cx="33" cy="-30" r="4.5" fill="#F7F6F2">
+          <animate attributeName="cx" values="33;47;47;33" keyTimes="0;0.35;0.75;1" dur="5s" repeatCount="indefinite"/>
+        </circle>
+
+        <!-- Micro wireframe lines -->
+        <rect x="-54" y="-12" width="76" height="5" rx="2.5" fill="#F7F6F2" fill-opacity="0.72"/>
+        <rect x="-54" y="-2" width="52" height="4" rx="2" fill="#6E6E80" fill-opacity="0.5"/>
+
+        <!-- Interactive button + ripple -->
+        <g transform="translate(0, 22)">
+          <!-- Expanding ripple on click -->
+          <rect x="-48" y="-11" width="96" height="22" rx="7" fill="none" stroke="#C4ADFF" stroke-width="1.5" opacity="0">
+            <animate attributeName="opacity" values="0;0;0.85;0;0" keyTimes="0;0.42;0.45;0.66;1" dur="5s" repeatCount="indefinite"/>
+            <animateTransform attributeName="transform" type="scale" values="1;1;1.02;1.24;1" keyTimes="0;0.42;0.45;0.66;1" dur="5s" repeatCount="indefinite"/>
+          </rect>
+          <g>
+            <animateTransform attributeName="transform" type="scale" values="1;1;0.94;1;1" keyTimes="0;0.41;0.45;0.50;1" dur="5s" repeatCount="indefinite"/>
+            <rect x="-48" y="-11" width="96" height="22" rx="7" fill="#9B72FF">
+              <animate attributeName="fill" values="#9B72FF;#9B72FF;#C84630;#9B72FF;#9B72FF" keyTimes="0;0.43;0.46;0.80;1" dur="5s" repeatCount="indefinite"/>
+            </rect>
+            <text x="0" y="3.5" text-anchor="middle" fill="#F7F6F2" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="700" letter-spacing="0.8">SHIP UI ↗</text>
+          </g>
+        </g>
+
+        <!-- Animated vector pointer cursor -->
+        <g>
+          <animateTransform attributeName="transform" type="translate" values="52 38;18 22;18 22;18 22;52 38" keyTimes="0;0.34;0.46;0.68;1" dur="5s" repeatCount="indefinite"/>
+          <path d="M0 0 L0 15 L4.2 11.2 L7.2 17 L9.5 15.8 L6.6 10 L11.8 10 Z" fill="#F7F6F2" stroke="#0C0C0E" stroke-width="1"/>
+        </g>
+      </g>
+    </g>
+
+    <!-- Gliding bottom seam beam -->
+    <line x1="0" y1="274.5" x2="850" y2="274.5" stroke="#262633" stroke-width="1"/>
+    <rect x="-180" y="273" width="220" height="3" fill="url(#seam-beam)">
+      <animate attributeName="x" values="-220;850" dur="5.2s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="849" height="275" rx="15.5" fill="none" stroke="#262633" stroke-width="1"/>
+</svg>

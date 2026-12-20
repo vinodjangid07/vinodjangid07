@@ -1,0 +1,49 @@
+<svg width="850" height="132" viewBox="0 0 850 132" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Footer — Built with care, speed and tactile detail by Vinod Jangid">
+  <defs>
+    <clipPath id="ft-outer"><rect width="850" height="132" rx="16"/></clipPath>
+    <radialGradient id="ft-aurora" cx="50%" cy="100%" r="60%">
+      <stop offset="0%" stop-color="#9B72FF" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#C84630" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ft-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0C0C0E"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#ft-outer)">
+    <rect width="850" height="132" fill="#0C0C0E"/>
+    <ellipse cx="425" cy="132" rx="460" ry="96" fill="url(#ft-aurora)">
+      <animate attributeName="rx" values="400;510;400" dur="8s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- Perspective studio grid -->
+    <line x1="257" y1="68" x2="-205" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="285" y1="68" x2="-100" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="313" y1="68" x2="5" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="341" y1="68" x2="110" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="369" y1="68" x2="215" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="397" y1="68" x2="320" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="425" y1="68" x2="425" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="453" y1="68" x2="530" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="481" y1="68" x2="635" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="509" y1="68" x2="740" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="537" y1="68" x2="845" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="565" y1="68" x2="950" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="593" y1="68" x2="1055" y2="132" stroke="#9B72FF" stroke-opacity="0.11" stroke-width="1"/>
+    <line x1="0" y1="74" x2="850" y2="74" stroke="#9B72FF" stroke-opacity="0.05" stroke-width="1"/>
+    <line x1="0" y1="86" x2="850" y2="86" stroke="#9B72FF" stroke-opacity="0.08" stroke-width="1"/>
+    <line x1="0" y1="101" x2="850" y2="101" stroke="#9B72FF" stroke-opacity="0.10" stroke-width="1"/>
+    <line x1="0" y1="119" x2="850" y2="119" stroke="#9B72FF" stroke-opacity="0.12" stroke-width="1"/>
+    <rect x="0" y="64" width="850" height="24" fill="url(#ft-fade)"/>
+
+    <!-- Copy -->
+    <text x="425" y="48" text-anchor="middle" fill="#F7F6F2" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.5">Built with taste, speed &amp; tactile detail.</text>
+    <text x="425" y="72" text-anchor="middle" fill="#A6A6B5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5">Have a product team that needs craft?  <tspan fill="#C4ADFF">infovinodjangid@gmail.com</tspan></text>
+
+    <!-- Status line (inline pulsing dot guarantees exact centering across all fonts) -->
+    <text x="425" y="109.5" text-anchor="middle" fill="#6E6E80" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="0.8"><tspan fill="#34D399">●<animate attributeName="opacity" values="1;0.3;1" dur="2.2s" repeatCount="indefinite"/></tspan>  vinodjangid.site  ·  JAIPUR, IN  ·  THANKS FOR STOPPING BY</text>
+  </g>
+  <rect x="0.5" y="0.5" width="849" height="131" rx="15.5" fill="none" stroke="#262633" stroke-width="1"/>
+</svg>
