@@ -1,96 +1,108 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1200&color=9B72FF&center=true&vCenter=true&width=520&lines=Frontend+Developer;Learning%2C+Living%2C+and+Leveling+up." alt="Typing SVG" />
-
-<br>
-
-# Hi, I'm Vinod Jangid 👋
-
-Frontend developer. I build interfaces and the products around them.
-
-<br>
-
-<a href="https://www.vinodjangid.site/"><img src="https://img.shields.io/badge/Portfolio-9B72FF?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/vinodjangid07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:infovinodjangid@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://twitter.com/Vinod_Jangid07"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=x&logoColor=white" alt="Twitter" /></a>
-
-</div>
-
-<br>
-
-<div align="center">
-
-<img src="./terminal.svg" width="760" alt="Animated terminal that types out who I am, my stack, and what I am building" />
-
-</div>
-
-<br>
-
-## ✨ About me
-
-I'm a frontend developer. I work with React, Next.js, Astro and Node.js.
-
-I like building small things on the side, and a few of them end up on [Uiverse](https://uiverse.io/profile/vinodjangid07) and [CodePen](https://codepen.io/vinodjangid07).
-
-If you're working on something and could use a frontend dev, [email me](mailto:infovinodjangid@gmail.com). My [portfolio](https://www.vinodjangid.site/) has the rest.
-
-<br>
-
-## 🛠 Tech stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,nodejs,firebase,supabase,mongodb&perline=12" alt="Languages, frameworks and databases" />
-<br><br>
-<img src="https://skillicons.dev/icons?i=figma,git,github,netlify,vercel&perline=10" alt="Tools" />
-
-</div>
-
-<br>
-
-## 📊 GitHub stats
-
-<div align="center">
-
-<img src="https://komarev.com/ghpvc/?username=your-github-vinodjangid07&color=blueviolet" alt="Profile views" />
-<a href="https://wakatime.com/@235697b3-0e7f-4ee0-94ee-e9aec63ba898"><img src="https://wakatime.com/badge/user/235697b3-0e7f-4ee0-94ee-e9aec63ba898.svg?color=9f65ff" alt="Total time coded since Sep 16 2023" /></a>
+<a href="https://www.vinodjangid.site/">
+  <img src="./assets/header.svg" width="850" alt="Vinod Jangid, frontend developer based in Jaipur, India" />
+</a>
 
 <br><br>
 
-<img src="https://github-stats-extended.vercel.app/api?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false" alt="GitHub stats" />
-<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=vinodjangid07&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact" alt="Top languages" />
+<a href="https://www.vinodjangid.site/"><img src="https://img.shields.io/badge/Portfolio-9B72FF?style=flat-square&logo=safari&logoColor=white" alt="Portfolio" /></a>
+<a href="https://www.linkedin.com/in/vinodjangid07/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:infovinodjangid@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://twitter.com/Vinod_Jangid07"><img src="https://img.shields.io/badge/X-1F2328?style=flat-square&logo=x&logoColor=white" alt="X" /></a>
+<a href="https://marketplace.visualstudio.com/items?itemName=vinodjangid07.purple-pexel"><img src="https://img.shields.io/badge/Purple%20Pexel-1F2328?style=flat-square&logo=visualstudiocode&logoColor=9B72FF" alt="Purple Pexel VS Code theme" /></a>
+
+</div>
+
+<br>
+
+## About
+
+I'm Vinod Jangid, a frontend developer in Jaipur working at Atomic Asher LLP. I build web interfaces with React, Next.js, Astro and TypeScript, usually paired with Supabase, Firebase or MongoDB.
+
+On the side, I make smaller UI pieces and side tools. Some of them live on [Uiverse](https://uiverse.io/profile/vinodjangid07) and [CodePen](https://codepen.io/vinodjangid07). If you need help on a frontend project, [email me](mailto:infovinodjangid@gmail.com) or check out my [portfolio](https://www.vinodjangid.site/).
+
+<br>
+
+<div align="center">
+
+<img src="./assets/terminal.svg" width="850" alt="Terminal summary with role, stack, recent projects and uptime" />
+
+</div>
+
+<br>
+
+## Projects
+
+| Project | Summary | Links |
+| :--- | :--- | :--- |
+| Kountt | Event registration, UPI verification and QR check-in | [Live](https://kountt.vinodjangid.site) · [Code](https://github.com/vinodjangid07/kountt) |
+| Scribadoo | Attendance and fee tracker for tutors and coaching classes | [Live](https://scribadoo.vinodjangid.site) · [Code](https://github.com/vinodjangid07/scribadoo) |
+| Tolimorra | Offline-first study timer with group Study Circles | [Live](https://tolimorra.vinodjangid.site) · [Code](https://github.com/vinodjangid07/Tolimorra) |
+| Pulsie | Emergency medical QR tag that works without an app | [Live](https://pulsie.vinodjangid.site) · [Code](https://github.com/vinodjangid07/pulsie) |
+| Almost | Wishlist app with savings targets and shared pools | [Live](https://almost.vinodjangid.site) · [Code](https://github.com/vinodjangid07/almost-wishlist) |
+
+Also: [Portfolio V1](https://github.com/vinodjangid07/vinodjangid07.github.io) (328 stars), [Pexelicons](https://github.com/vinodjangid07/Pexelicons) (29 stars), [KeepItAlive](https://github.com/vinodjangid07/keepitalive), [Proxima Notes](https://github.com/vinodjangid07/proxima-notes), [Vyredin](https://github.com/vinodjangid07/Vyredin) and [Purple Pexel](https://marketplace.visualstudio.com/items?itemName=vinodjangid07.purple-pexel).
+
+<br>
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,astro,tailwind,nodejs,express,firebase,supabase,mongodb&perline=13" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Astro, Tailwind CSS, Node.js, Express, Firebase, Supabase, MongoDB" />
+<br><br>
+<img src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,vercel,netlify,powershell&perline=8" alt="Figma, Git, GitHub, Postman, VS Code, Vercel, Netlify, PowerShell" />
+
+</div>
+
+<br>
+
+## Stats
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=your-github-vinodjangid07&color=9b72ff&style=flat-square" alt="Profile views" />
+<a href="https://wakatime.com/@235697b3-0e7f-4ee0-94ee-e9aec63ba898"><img src="https://wakatime.com/badge/user/235697b3-0e7f-4ee0-94ee-e9aec63ba898.svg?color=9b72ff&style=flat-square" alt="Total time coded since Sep 16 2023" /></a>
+<a href="https://github.com/vinodjangid07?tab=followers"><img src="https://img.shields.io/github/followers/vinodjangid07?label=followers&style=flat-square&color=9b72ff&labelColor=21262d" alt="GitHub followers" /></a>
 
 <br><br>
 
-### 🔝 Top Contributed Repo
+<img height="180" src="https://github-stats-extended.vercel.app/api?username=vinodjangid07&show_icons=true&include_all_commits=true&count_private=false&bg_color=11141a&border_color=2a2f3a&border_radius=10&title_color=f0f2f5&icon_color=9b72ff&text_color=b1bac4&ring_color=9b72ff" alt="GitHub stats" />
+&nbsp;
+<img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=vinodjangid07&layout=compact&langs_count=6&bg_color=11141a&border_color=2a2f3a&border_radius=10&title_color=f0f2f5&text_color=b1bac4" alt="Top languages" />
 
-<img src="https://github-contributor-stats.vercel.app/api?username=vinodjangid07&limit=5&theme=dark&combine_all_yearly_contributions=true" alt="Top contributed repo" />
+<br><br>
+
+<img src="https://streak-stats.demolab.com/?user=vinodjangid07&border=2a2f3a&border_radius=10&background=11141a&ring=9b72ff&fire=9b72ff&currStreakLabel=f0f2f5&sideLabels=b1bac4&dates=8b949e&currStreakNum=f0f2f5&sideNums=f0f2f5&stroke=2a2f3a" alt="GitHub streak stats" />
+
+<br><br>
+
+<img src="./assets/contributions.svg" width="850" alt="Contributions from Dec 2025 to Dec 2026: 477 total, 132 active days, peak November with 97" />
+
+<br><br>
+
+### Top contributed repos
+
+<img src="https://github-contributor-stats.vercel.app/api?username=vinodjangid07&limit=5&combine_all_yearly_contributions=true&theme=dark&bg_color=11141a&border_color=2a2f3a&title_color=f0f2f5&text_color=b1bac4" alt="Top contributed repositories" />
 
 </div>
 
 <br>
 
-## 🌐 Find me elsewhere
+## Elsewhere
 
 <div align="center">
 
-<a href="https://uiverse.io/profile/vinodjangid07"><img src="https://img.shields.io/badge/Uiverse-1F1F1F?style=flat-square" alt="Uiverse" /></a>
-<a href="https://codepen.io/vinodjangid07"><img src="https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white" alt="CodePen" /></a>
-<a href="https://www.instagram.com/pexel_ui/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://uiverse.io/profile/vinodjangid07"><img src="https://img.shields.io/badge/Uiverse-21262d?style=flat-square" alt="Uiverse" /></a>
+<a href="https://codepen.io/vinodjangid07"><img src="https://img.shields.io/badge/CodePen-21262d?style=flat-square&logo=codepen&logoColor=white" alt="CodePen" /></a>
+<a href="https://www.instagram.com/pexel_ui/"><img src="https://img.shields.io/badge/Instagram-21262d?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://ko-fi.com/I2I2VPYED"><img src="https://img.shields.io/badge/Ko--fi-21262d?style=flat-square&logo=kofi&logoColor=white" alt="Ko-fi" /></a>
 
-</div>
+<br><br>
 
-<br>
-
-<div align="center">
-
-### ☕ Support my work
-
-[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/I2I2VPYED)
-
-<br>
-
-<sub>Built with care. Thanks for stopping by.</sub>
+<a href="https://www.vinodjangid.site/">
+  <img src="./assets/footer.svg" width="850" alt="Thanks for stopping by. vinodjangid.site" />
+</a>
 
 </div>
